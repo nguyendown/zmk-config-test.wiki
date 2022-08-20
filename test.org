@@ -2,5 +2,5 @@
 
 #+ATTR_HTML: :title IMG_5460
 [[./res/IMG_5460.jpg]]
-
+[[/res/IMG_5460.jpg|]]
 [[/]]
