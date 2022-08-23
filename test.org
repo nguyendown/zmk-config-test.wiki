@@ -1,7 +1,7 @@
 * cresk_100
 
 ** Parts
-| PCBs                    |  2 | See [[*** PCB manufacture parameters]]                                |
+| PCBs                    |  2 | See [[*** PCB manufacture parameters]]           |
 | BlackPill STM32F4       |  1 | The cheapest one is STM32F401CC.             |
 | I2C 128x32 OLED display |  1 | Optional.                                    |
 | 6mm button switch       |  1 | Reset button. Optional.                      |
