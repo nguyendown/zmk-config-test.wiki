@@ -30,12 +30,12 @@
 
 
 *** PCB manufacturing parameters
-Designs: 1, single PCB, no panelization.
-Material: FR-4
-Layers: 2
-Thickness: 1.6mm
-Surface treatment: HASL Lead Free
-Outer Copper: 1 oz
+Designs: 1, single PCB, no panelization.\\
+Material: FR-4\\
+Layers: 2\\
+Thickness: 1.6mm\\
+Surface treatment: HASL Lead Free\\
+Outer Copper: 1 oz\\
 
 *** USB Type C cable
 Use a USB C-A cable.
