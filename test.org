@@ -11,7 +11,7 @@
 | EC11 rotary encoders    |  2 | Short (15 mm) and flat shafts are preferred. |
 | Rotary knobs            |  2 | Maximum diameter is 30 mm.                   |
 | 1N4148 DO-35 diodes     | 50 |                                              |
-| Rubber bumpers          |  8 | 3M SJ5382 or 3M SJ5302                       |
+| Rubber bumpers          |  8 | 3M SJ5382 or 3M SJ5302.                      |
 
 *** PCB manufacture parameters
 - Designs: 1, single PCB, no panelization.
