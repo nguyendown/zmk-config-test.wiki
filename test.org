@@ -1,19 +1,19 @@
 * cresk_100
 
 ** Parts
-| PCBs                    |  2 |                                                     |
-| BlackPill STM32F4       |  1 | STM32F401CC is the cheapest.                        |
-| I2C 128x32 OLED display |  1 | Optional.                                           |
-| 6mm button switch       |  1 | Reset button. Optional.                             |
-| USB C-A cable           |  1 | USB C-C may not work.                               |
-| RJ45 cable              |  1 | Straight through RJ45 cable.                        |
-| RJ45 connectors         |  2 | Metal shielded connectors are recommended.          |
-| EC11 rotary encoders    |  2 | Short (15 mm) and flat shafts are preferred.        |
-| Rotary knobs            |  2 | Maximum diameter is 30 mm.                          |
-| 1N4148 DO-35 diodes     | 50 |                                                     |
-| Rubber bumpers          |  8 | 3M SJ5382 6.4 mm 1.9 mm or 3M SJ5302 7.9 mm 2.2 mm. |
+| PCBs                    |  2 |                                              |
+| BlackPill STM32F4       |  1 | The cheapest one is STM32F401CC              |
+| I2C 128x32 OLED display |  1 | Optional.                                    |
+| 6mm button switch       |  1 | Reset button. Optional.                      |
+| USB C-A cable           |  1 | USB C-C may not work.                        |
+| RJ45 cable              |  1 | Straight through RJ45 cable.                 |
+| RJ45 connectors         |  2 | Metal shielded connectors are recommended.   |
+| EC11 rotary encoders    |  2 | Short (15 mm) and flat shafts are preferred. |
+| Rotary knobs            |  2 | Maximum diameter is 30 mm.                   |
+| 1N4148 DO-35 diodes     | 50 |                                              |
+| Rubber bumpers          | 10 | 3M SJ5382 or 3M SJ5302                       |
 
-*** PCB manufacturing parameters
+*** PCB manufacture parameters
 - Designs: 1, single PCB, no panelization.
 - Material: FR-4
 - Layers: 2
