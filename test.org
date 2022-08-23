@@ -1,6 +1,48 @@
-* s
+* cresk_100
 
-#+ATTR_HTML: :title IMG_5460
-[[./res/IMG_5460.jpg]]
+** Parts
+- PCB set
+- 1x STM32F401CC BlackPill board
+- 1x I2C OLED 128x32 display (optional)
+- 1x 6mm button switch (optional)
+- 1x USB type C cable
+- 1x RJ45 cable
+- 2x RJ45 connectors
+- 2x EC11 rotary encoders
+- 2x rotary knobs
+- 50x 1N4148 DO-35 diodes
+- 34x or 38x MX switches
+- 34x or 38x 1u keycaps
+- 8x rubber bumpers
+
+| PCBs                    |  2 |                                              |
+| BlackPill STM32F4       |  1 | STM32F401CC is the cheapest.                 |
+| I2C 128x32 OLED display |  1 | Optional.                                    |
+| 6mm button switch       |  1 | Reset button. Optional.                      |
+| USB C-A cable           |  1 | USB C-C may not work.                        |
+| RJ45 cable              |  1 | Straight through RJ45 cable.                 |
+| RJ45 connectors         |  2 | Metal shielded connectors are recommended.   |
+| EC11 rotary encoders    |  2 | Short (15 mm) and flat shafts are preferred. |
+| Rotary knobs            |  2 | Maximum diameter is 30 mm.                   |
+| 1N4148 DO-35 diodes     | 50 |                                              |
+| Rubber bumpers          |  8 | 3M SJ5382 6.4 mm 1.9 mm or                   |
+|                         |    | 3M SJ5302 7.9 mm 2.2 mm                      |
+
+
+*** PCB manufacturing parameters
+Designs: 1, single PCB, no panelization.
+Material: FR-4
+Layers: 2
+Thickness: 1.6mm
+Surface treatment: HASL Lead Free
+Outer Copper: 1 oz
+
+*** USB Type C cable
+Use a USB C-A cable.
+BlackPills CC lines share one single pull-down resistor.
+USB C-C may not work.
+
+*** EC11
+Flat shaft, serrated shaft, knurled shaft
+
 [[/res/IMG_5460.jpg|]]
-[[/]]
