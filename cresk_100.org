@@ -32,10 +32,10 @@
 - Outer Copper: 1 oz
 
 * cresk
-| Name       | Board     | Switch     | Hotswap | Spacing WxH | Size WxH   |
-|------------+-----------+------------+---------+-------------+------------|
-| cresk_100  | BlackPill | MX         | No      | 19x19 mm    | 100x100 mm |
-| cresk_choc | ProMicro  | Kailh Choc | No      | 17x17 mm    | 102x73 mm  |
+| Name       | Board     | Switch     | Spacing WxH | Hotswap |
+|------------+-----------+------------+-------------+---------|
+| cresk_100  | BlackPill | MX, 5-pin  | 19x19 mm    | No      |
+| cresk_choc | ProMicro  | Kailh Choc | 17x17 mm    | No      |
 
 * BlackPill
 ** USB C cable
