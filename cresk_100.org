@@ -54,7 +54,3 @@ Knurled shaft. Serrated shaft. Splined shaft.
 3M SJ5302 7.9 mm 2.2 mm
 
 [[/res/IMG_5460.jpg|]]
-
-[[file:/res/IMG_5460.jpg]]
-
-[[http://melpa.org/#/vhdl-tools][file:http://melpa.org/packages/vhdl-tools-badge.svg]]
