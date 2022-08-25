@@ -1,7 +1,19 @@
 * cresk_100
 
+** Specs
+- Split 34 keys
+- 3x5, 2 thumbs left, 2 thumbs right
+- Reversible PCBs
+- ZMK firmware
+- OLED display
+- Rotary encoders
+
+[[/res/cresk-User_Drawings.png|]]
+
+[[/res/cresk-User_Drawings.svg|]]
+
 ** Parts
-| PCBs                    |  2 | See [[#pcb-manufacture-parameters][PCB manufacture parameters]] |
+| PCBs                    |  2 | See [[#pcb-manufacture-parameters][PCB manufacture parameters]]               |
 | BlackPill STM32F4       |  1 | The cheapest one is STM32F401CC.             |
 | I2C 128x32 OLED display |  1 | Optional.                                    |
 | 6mm button switch       |  1 | Reset button. Optional.                      |
@@ -14,7 +26,6 @@
 | Rubber bumpers          |  8 | At least 1.9 mm in height.                   |
 
 *** PCB manufacture parameters
-[:pcb]
 - Designs: 1, single PCB, no panelization.
 - Material: FR-4
 - Layers: 2
