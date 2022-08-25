@@ -3,7 +3,7 @@
 ** Specs
 - Split
 - 34 keys, 3x5, 2 thumbs left, 2 thumbs right
-- Reversible PCBs, 100x100 mm
+- Reversible PCB, 100x100 mm
 - ZMK firmware
 - OLED display
 - Rotary encoders
