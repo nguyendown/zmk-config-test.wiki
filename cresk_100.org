@@ -34,7 +34,7 @@
 * cresk
 | Name       | Board     | Switch     | Spacing WxH | Hotswap |
 |------------+-----------+------------+-------------+---------|
-| cresk_100  | BlackPill | MX, 5-pin  | 19x19 mm    | No      |
+| [[/cresk_100][cresk_100]]  | BlackPill | MX, 5-pin  | 19x19 mm    | No      |
 | cresk_choc | ProMicro  | Kailh Choc | 17x17 mm    | No      |
 
 * BlackPill
