@@ -38,9 +38,39 @@
 | cresk_choc | ProMicro  | Kailh Choc | 17x17 mm    | No      |
 
 * BlackPill
+WeAct BlackPill and its clones use the STM32F4.
+More info about the board can be found on [[https://github.com/WeActStudio/WeActStudio.MiniSTM32F4x1][WeAct Github]].
+
+| MCU         | Flash  | RAM    | Price |
+|-------------+--------+--------+-------|
+| STM32F401CC | 256 KB | 64 KB  | $2.66 |
+| STM32F401CD | 384 KB | 96 KB  |       |
+| STM32F401CE | 512 KB | 96 KB  |       |
+| STM32F411CE | 512 KB | 128 KB | $5.90 |
+
+** TinyUF2 bootloader
+In this guide, bootloader is a user program stored in user flash,
+while system bootloader is in the system memory.
+You will first enter system bootloader to install Adafruit TinyUF2 bootloader.
+
+TinyUF2 bootloader releases are on Adafruit Github.
+
+*** System bootloader
+To enter system bootloader, hold BOOT0, press NRST, then release BOOT0.
+If host doesn't recognize the device,
+short pins A10 & GND and try to enter system bootloader again.
+
+*** TinyUF2 bootloader installation
+- Download [[https://github.com/adafruit/tinyuf2/releases/download/0.9.4/tinyuf2-stm32f401_blackpill-0.9.4.zip][tinyuf2-stm32f401_blackpill-0.9.4.zip]]
+- Enter system bootloader
+- Upload the bootloader using ~dfu-util~
+#+begin_src
+dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D tinyuf2-stm32f401_blackpill-0.9.4.bin
+#+end_src
+
 ** USB C cable
 Use a USB C-A cable.
-BlackPills CC lines share one single pull-down resistor.
+BlackPill CC lines share a single pull-down resistor.
 USB C-C may not work.
 
 * EC11
