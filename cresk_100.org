@@ -31,11 +31,22 @@
 - Surface treatment: HASL Lead Free
 - Outer Copper: 1 oz
 
+** Firmware
+*** Github Actions
+*** Local build
+#+begin_src
+cd /path/to/zmk
+git remote add nguyendown https://github.com/nguyendown/zmk
+git fetch nguyendown
+git switch cresk
+west build -p -b blackpill_f401cc -- -DZMK_CONFIG=/home/down/source/zmk-config/config -DSHIELD=cresk_100 '-DCONFIG_ZMK_WIDGET_LABEL_TEXT="text here"'
+#+end_src
+
 * cresk
-| Name       | Board     | Switch     | Spacing WxH | Hotswap |
-|------------+-----------+------------+-------------+---------|
-| [[./cresk_100][cresk_100]]  | BlackPill | MX, 5-pin  | 19x19 mm    | No      |
-| cresk_choc | ProMicro  | Kailh Choc | 17x17 mm    | No      |
+| Name       | Board     | Switch     | Spacing WxH |
+|------------+-----------+------------+-------------|
+| [[./cresk_100][cresk_100]]  | BlackPill | MX, 5-pin  | 19x19 mm    |
+| cresk_choc | ProMicro  | Kailh Choc | 17x17 mm    |
 
 * BlackPill
 WeAct BlackPill and its clones use the STM32F4.
